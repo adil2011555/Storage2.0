@@ -1,0 +1,14 @@
+body{
+    background-color: #99CC00;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 200px;
+}
+button{
+    height: 40px;
+    width: 160px;
+    border-radius: 15px;
+    background-color: black;
+    color: #fff;
+}
